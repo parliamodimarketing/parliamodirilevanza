@@ -16,10 +16,12 @@ Fa parte di [Parliamo di Marketing](https://www.parliamodimarketing.it/) e accom
 | Allegra Panichi | Cortilia | Brand Coordinator |
 | Fabrizio Nucifora | Pasta Armando (De Matteis Agroalimentare) | Global Sales & Marketing Director – Proprietary Brands Business Unit |
 | Gianluca Tacchella | Carrera Jeans | CEO |
-| Marco Nuzzo | Freudenberg Home and Cleaning Solutions | Senior Director Distributor Management |
-| Fausta Fiumi | Bonomelli | Chief Division Officer – Food, Gruppo Montenegro |
+| Marco Nuzzo | Vileda | Senior Director Distributor Management |
+| Fausta Fiumi | Gruppo Montenegro | Chief Division Officer – Food |
+| Alessio Mazzuca | Terre Cevico | Responsabile Marketing, Terre Cevico |
+| Giampiero Giunta | Brand Director P&G | Brand Director – Grooming – Europe Media, DTC & AI |
 
-Le risposte sono riportate con le parole delle persone intervistate, così come compaiono nel libro *Essere bravi non basta* (Barbara Lorenzini, 2026), con la sola correzione della punteggiatura dove serviva. Nella risposta di Chiara Panesi, su sua richiesta, «tamarri» è diventato «troppo appariscenti». La risposta di Allegra Panichi parte dal secondo paragrafo dell'intervista. Le risposte di Fabrizio Nucifora, Gianluca Tacchella, Marco Nuzzo e Fausta Fiumi sono state raccolte dopo l'uscita del libro, apposta per questa pagina; quella di Nucifora è trascritta dalla registrazione.
+Le risposte sono riportate con le parole delle persone intervistate, così come compaiono nel libro *Essere bravi non basta* (Barbara Lorenzini, 2026), con la sola correzione della punteggiatura dove serviva. Nella risposta di Chiara Panesi, su sua richiesta, «tamarri» è diventato «troppo appariscenti». La risposta di Allegra Panichi parte dal secondo paragrafo dell'intervista. Le risposte di Fabrizio Nucifora, Gianluca Tacchella, Marco Nuzzo, Fausta Fiumi, Alessio Mazzuca e Giampiero Giunta sono state raccolte dopo l'uscita del libro, apposta per questa pagina; quella di Nucifora è trascritta dalla registrazione.
 
 ## Com'è fatta
 
@@ -57,6 +59,7 @@ Aggiungendo `#` e l'id in fondo all'indirizzo, la pagina si apre già sulla risp
 - `…/#panichi`
 - `…/#nucifora`
 - `…/#tacchella`
+- `…/#giunta`
 
 Sono comodi per un post o per un messaggio a chi ha risposto.
 
