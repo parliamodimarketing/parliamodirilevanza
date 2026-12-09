@@ -19,8 +19,9 @@ Fa parte di [Parliamo di Marketing](https://www.parliamodimarketing.it/) e accom
 | Fausta Fiumi | Gruppo Montenegro | Chief Division Officer – Food |
 | Alessio Mazzuca | Terre Cevico | Responsabile Marketing, Terre Cevico |
 | Giampiero Giunta | Brand Director P&G | Brand Director – Grooming – Europe Media, DTC & AI |
+| Sabrina Bianchi | BPER Banca | Head of Brand & Marketing Communication |
 
-Le risposte sono riportate con le parole delle persone intervistate, così come compaiono nel libro *Essere bravi non basta* (Barbara Lorenzini, 2026), con la sola correzione della punteggiatura dove serviva. Nella risposta di Chiara Panesi, su sua richiesta, «tamarri» è diventato «troppo appariscenti». La risposta di Allegra Panichi parte dal secondo paragrafo dell'intervista. Le risposte di Gianluca Tacchella, Marco Nuzzo, Fausta Fiumi, Alessio Mazzuca e Giampiero Giunta sono state raccolte dopo l'uscita del libro, apposta per questa pagina.
+Le risposte sono riportate con le parole delle persone intervistate, così come compaiono nel libro *Essere bravi non basta* (Barbara Lorenzini, 2026), con la sola correzione della punteggiatura dove serviva. Nella risposta di Chiara Panesi, su sua richiesta, «tamarri» è diventato «troppo appariscenti». La risposta di Allegra Panichi parte dal secondo paragrafo dell'intervista. Le risposte di Gianluca Tacchella, Marco Nuzzo, Fausta Fiumi, Alessio Mazzuca, Giampiero Giunta e Sabrina Bianchi sono state raccolte dopo l'uscita del libro, apposta per questa pagina.
 
 ## Com'è fatta
 
